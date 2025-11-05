@@ -1,0 +1,21 @@
+{
+  "name": "entrainement-grades-police",
+  "version": "1.0.0",
+  "description": "Application d'entraînement aux grades de police municipale",
+  "main": "index.html",
+  "scripts": {
+    "dev": "npx http-server . -p 8080 -o",
+    "start": "npx http-server . -p 8080 -o"
+  },
+  "keywords": [
+    "police",
+    "grades",
+    "entrainement",
+    "flashcards"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {}
+}
+
+

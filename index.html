@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Entraînement aux Grades de Police</title>
+    <link rel="stylesheet" href="styles.css">
+    <!-- SheetJS pour lire les fichiers Excel -->
+    <script src="https://cdn.sheetjs.com/xlsx-0.20.0/package/dist/xlsx.full.min.js"></script>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🎖️ Entraînement aux Grades de Police</h1>
+            <p class="subtitle">Cliquez sur les cartes pour les retourner</p>
+        </header>
+
+        <div class="category-selector">
+            <button id="policeBtn" class="category-btn active" data-category="police">
+                👮 Police
+            </button>
+            <button id="spmBtn" class="category-btn" data-category="spm">
+                🚔 SPM
+            </button>
+        </div>
+
+        <div id="loadingMessage" class="loading-message" style="display: none;">
+            ⏳ Chargement des cartes...
+        </div>
+
+        <div class="controls">
+            <button id="shuffleBtn" class="btn">🔀 Mélanger</button>
+            <button id="flipAllBtn" class="btn">🔄 Retourner toutes</button>
+            <div class="stats">
+                <span id="totalCards">0</span> cartes
+            </div>
+        </div>
+
+        <div id="cardsContainer" class="cards-container">
+            <!-- Les cartes seront générées dynamiquement par JavaScript -->
+        </div>
+        
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
+
