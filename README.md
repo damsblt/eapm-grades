@@ -20,6 +20,10 @@ Cliquez sur une carte pour la retourner et découvrir le nom du grade.
 - 🎨 Interface moderne et intuitive
 - 📊 Lecture automatique depuis fichiers Excel
 
+## 🧠 Aide-mémoire (diagramme Mermaid)
+
+Un diagramme Mermaid (ordre **exactement** celui des fichiers Excel) est disponible ici : `MEMO_GRADES.md`.
+
 ## 📁 Structure du projet
 
 ```
